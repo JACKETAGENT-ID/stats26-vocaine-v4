@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaribStats — The Caribbean in Numbers</title>
+<meta name="description" content="Population, GDP, growth, life expectancy, urban share and unemployment for 14 Caribbean nations — every figure sourced to the World Bank, 2023.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a2e4d'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23ffb59d' font-family='Georgia'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1><a href="#/">CaribStats</a></h1>
+    <span class="tag">The Caribbean in Numbers</span>
+  </div>
+  <nav id="nav">
+    <a href="#/" data-route="">Countries</a>
+    <a href="#/compare" data-route="compare">Compare</a>
+    <a href="#/rankings" data-route="rankings">Rankings</a>
+    <a href="#/sources" data-route="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>
+  CaribStats — an original statistics site built for the make.fun best national
+  statistics site bounty. All figures: World Bank, World Development Indicators,
+  reference year 2023 unless a figure's own year is stated. Unemployment is the
+  ILO modelled estimate carried by WDI. Where the World Bank publishes no value,
+  the site says so instead of estimating. No data leaves your browser; the site
+  makes no network requests.
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
